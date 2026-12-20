@@ -1,0 +1,10 @@
+PLOTLY DESDE CERO · AQUAPY INGENIERÍA
+
+Extrae los archivos del ZIP. Abre mundo.html en un navegador de escritorio para explorar la gráfica sin instalar Python.
+
+Para practicar abre mundo.ipynb en VS Code con las extensiones Python y Jupyter. Selecciona tu entorno de Python y ejecuta las celdas en orden. La primera celda necesita internet si aún te faltan paquetes. Si el entorno solicita reiniciar el núcleo, reinicia y sigue desde el paso 2.
+
+Cada versión se muestra en su propia celda para que puedas comparar. El paso 11 es opcional. Al ejecutar el paso 12 se guarda mundo.html en la carpeta de trabajo. Cambia el nombre si quieres conservar el original.
+
+Fuente de datos histórica: Gapminder, incluida en Plotly Express (1952–2007).
+https://plotly.com/python/animations/
